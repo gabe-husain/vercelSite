@@ -16,7 +16,11 @@ const nextConfig = {
   // Vowel Lab lives in its own repo (github.com/gabe-husain/vowel-lab) and is built by GitHub Pages.
   // /vowel-lab/* is proxied there, so every push to that repo shows up here with nothing copied.
   async redirects() {
-    return [{ source: "/vowel-lab", destination: "/vowel-lab/index.html", permanent: false }];
+    return [
+      { source: "/vowel-lab", destination: "/vowel-lab/index.html", permanent: false },
+      // Onset Log is a static, installable web app in public/onset, built from its own repo (piruclone/build.sh --vercel).
+      { source: "/onset", destination: "/onset/index.html", permanent: false },
+    ];
   },
 
   async rewrites() {
