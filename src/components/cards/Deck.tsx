@@ -18,6 +18,7 @@ export interface CardInformationProps {
     subtitle: string;
     content: string;
     link?: string;
+    source?: string;
 }
 
 interface DeckInfoProps {
@@ -34,6 +35,7 @@ export function Deck({ cards }: DeckInfoProps) {
                             <Card className="deck-card">
                                 <Link
                                     href={card.link || '#'}
+                                    className="deck-card-main"
                                 >
                                     <CardHeader className="deck-card-header">
                                         <CardTitle className="deck-card-title">
@@ -49,10 +51,21 @@ export function Deck({ cards }: DeckInfoProps) {
                                             dangerouslySetInnerHTML={{ __html: card.content }}
                                         />
                                     </CardContent>
-                                    <CardFooter className="deck-card-footer">
-                                        <span className="deck-link">Visit</span>
-                                    </CardFooter>
                                 </Link>
+                                <CardFooter className="deck-card-footer">
+                                    <span className="deck-link">Visit</span>
+                                    {card.source && (
+                                        <a
+                                            href={card.source}
+                                            className="deck-link deck-source"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            aria-label={`${card.title} source code on GitHub`}
+                                        >
+                                            GitHub
+                                        </a>
+                                    )}
+                                </CardFooter>
                             </Card>
                         </TrailCard>
                     </CardAnimation>

@@ -11,7 +11,8 @@ export const deprecatedCardData = [
         title: "Spotify Now Playing Viewer and Playlist Generator",
         subtitle: "FLASK - Deprecated, but was a cool project while it lasted",
         content: "Used marquee animation and album color analysis to create dynamic backgrounds. Featured both a marquee-only view and album cover display options.",
-        link: "https://gawesome13.pythonanywhere.com/"
+        link: "https://gawesome13.pythonanywhere.com/",
+        source: "https://github.com/gabe-husain/spotVisualization"
     },
 ];
 
@@ -20,15 +21,17 @@ export const currentCardData = [
         id: "onset-log",
         title: "Onset Log",
         subtitle: "HTML/JS - Coded by Claude, ideas and features by Gabriel",
-        content: "A private journal for when caffeine and medications kick in, peak and wear off: live dose curves, tap-to-mark onset and peak to learn your own timing, and safety checks for dose limits and risky combinations before every log.<br>Installable on iPhone, works offline, encrypted on your device and blocked from contacting any other site.<br>Source: github.com/gabe-husain/onset-log",
-        link: "https://onset-log.vercel.app"
+        content: "A private journal for when caffeine and medications kick in, peak and wear off: live dose curves, tap-to-mark onset and peak to learn your own timing, and safety checks for dose limits and risky combinations before every log.<br>Installable on iPhone, works offline, encrypted on your device and blocked from contacting any other site.",
+        link: "https://onset-log.vercel.app",
+        source: "https://github.com/gabe-husain/onset-log"
     },
     {
         id: "vowel-lab",
         title: "Vowel Lab",
         subtitle: "HTML/JS - Coded by Claude, ideas and features by Gabriel",
-        content: "Hear and see what makes one vowel different from another: drag a vowel around the chart, watch formants in a live spectrum, build continua, play MMN-style oddball sequences, and turn Praat formant tables into clean medians.<br>Includes a bonus set of Gabriel's own vowels.<br>Source: github.com/gabe-husain/vowel-lab",
-        link: "/vowel-lab/index.html"
+        content: "Hear and see what makes one vowel different from another: drag a vowel around the chart, watch formants in a live spectrum, build continua, play MMN-style oddball sequences, and turn Praat formant tables into clean medians.<br>Includes a bonus set of Gabriel's own vowels.",
+        link: "/vowel-lab/index.html",
+        source: "https://github.com/gabe-husain/vowel-lab"
     },
     {
         id: "obsidian-blog-starter",
@@ -56,7 +59,8 @@ export const currentCardData = [
         title: "My Inventory",
         subtitle: "NEXT.JS - the main reason for this site",
         content: "Gabriel's inventory of his stuff. It's a work in progress, but it's pretty cool, and you know exactly whats in his pantry",
-        link: "/myInv"
+        link: "/myInv",
+        source: "https://github.com/gabe-husain/vercelSite"
     }
 ];
 
@@ -111,7 +115,8 @@ export const otherProjectsCardData = [
         title: "Custom Subtitles Extension",
         subtitle: "JS - Allows Subtitles on any page for any video using SRT",
         content: "Complete - I hate video player subtitles, here I'll allow you to upload one or multiple SRT files on any page, especially for your streamed/pir*ted movies! drag and drop chrome extension, under chrome web store review",
-        link: "https://chromewebstore.google.com/detail/dual-subtitle-overlay/dkmlgdlmkbhldejdbdkglbgffahnioml"
+        link: "https://chromewebstore.google.com/detail/dual-subtitle-overlay/dkmlgdlmkbhldejdbdkglbgffahnioml",
+        source: "https://github.com/gabe-husain/custom-subtitles"
     },
 
 ];

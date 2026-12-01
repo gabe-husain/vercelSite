@@ -73,6 +73,43 @@
     flex: none;
     margin-top: auto;
     padding-top: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+/* The main link covers the whole card, so a click anywhere opens the project. */
+.deck-card {
+    position: relative;
+}
+
+.deck-card-main {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    color: inherit;
+    text-decoration: none;
+}
+
+.deck-card-main::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    z-index: 1;
+}
+
+/* The GitHub link sits above that cover so it can be clicked on its own. */
+.deck-source {
+    position: relative;
+    z-index: 2;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.deck-source:hover,
+.deck-source:focus-visible {
+    color: rgba(var(--muted-foreground), 0.8);
 }
   
 .deck-link {
