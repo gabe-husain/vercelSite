@@ -17,6 +17,13 @@ export const deprecatedCardData = [
 
 export const currentCardData = [
     {
+        id: "onset-log",
+        title: "Onset Log",
+        subtitle: "HTML/JS - Coded by Claude, ideas and features by Gabriel",
+        content: "A private journal for when caffeine and medications kick in, peak and wear off: live dose curves, tap-to-mark onset and peak to learn your own timing, and safety checks for dose limits and risky combinations before every log.<br>Installable on iPhone, works offline, encrypted on your device and blocked from contacting any other site.<br>Source: github.com/gabe-husain/onset-log",
+        link: "https://onset-log.vercel.app"
+    },
+    {
         id: "vowel-lab",
         title: "Vowel Lab",
         subtitle: "HTML/JS - Coded by Claude, ideas and features by Gabriel",

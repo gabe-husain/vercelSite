@@ -18,8 +18,10 @@ const nextConfig = {
   async redirects() {
     return [
       { source: "/vowel-lab", destination: "/vowel-lab/index.html", permanent: false },
-      // Onset Log is a static, installable web app in public/onset, built from its own repo (piruclone/build.sh --vercel).
-      { source: "/onset", destination: "/onset/index.html", permanent: false },
+      // Onset Log (github.com/gabe-husain/onset-log) runs on its own origin so no other page on this
+      // site can read its on-device storage. Redirect (never rewrite/proxy) to keep that isolation.
+      { source: "/onset", destination: "https://onset-log.vercel.app", permanent: false },
+      { source: "/onset/:path*", destination: "https://onset-log.vercel.app", permanent: false },
     ];
   },
 
